@@ -1,0 +1,12 @@
+{
+  "login": "Login",
+  "logout": "Logout",
+  "books": "Books",
+  "borrow": "Borrow",
+  "return": "Return",
+  "admin_dashboard": "Admin Dashboard",
+  "student_dashboard": "Student Dashboard",
+  "borrowed_books": "Borrowed Books",
+  "search": "Search",
+  "register": "Register"
+}
