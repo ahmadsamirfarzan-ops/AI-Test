@@ -1,0 +1,12 @@
+{
+  "login": "Вход",
+  "logout": "Выход",
+  "books": "Книги",
+  "borrow": "Взять",
+  "return": "Вернуть",
+  "admin_dashboard": "Панель администратора",
+  "student_dashboard": "Панель студента",
+  "borrowed_books": "Выданные книги",
+  "search": "Поиск",
+  "register": "Регистрация"
+}
